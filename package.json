@@ -1,0 +1,19 @@
+{
+  "name": "sanscript",
+  "version": "0.1.0",
+  "description": "Санскрипт: TypeScript на деванагари, с мантрами",
+  "type": "module",
+  "bin": {
+    "ss": "bin/ss.js"
+  },
+  "scripts": {
+    "build": "node --no-warnings scripts/build.js",
+    "mleccha:export": "node --no-warnings scripts/mleccha.js export",
+    "mleccha:import": "node --no-warnings scripts/mleccha.js import",
+    "test": "node --no-warnings --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT"
+}
