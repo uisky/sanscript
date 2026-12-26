@@ -1,7 +1,7 @@
 ॐ गं गणपतये नमः
 
 ॥ Урдхва-падмасана — «поднятый лотос». Программа для браузера:
-॥ ss to-js examples/urdhva-padmasana.ss -o examples/urdhva-padmasana.js
+॥ ssc to-js examples/urdhva-padmasana.ss -o examples/urdhva-padmasana.js
 ॥ и открыть examples/urdhva-padmasana.html через локальный сервер.
 ॥ प्राणायाम (пранаяма) — это THREE, библиотека three.js.
 आवाहन * नाम प्राणायाम मूल "three" ॐ

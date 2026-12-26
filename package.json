@@ -4,7 +4,9 @@
   "description": "Санскрипт: TypeScript на деванагари, с мантрами",
   "type": "module",
   "bin": {
-    "ss": "bin/ss.js"
+    "ssc": "bin/ssc.js",
+    "om": "bin/ssc.js",
+    "sanscript": "bin/ssc.js"
   },
   "scripts": {
     "build": "node --no-warnings scripts/build.js",

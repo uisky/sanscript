@@ -10,7 +10,7 @@ import { chandas, scan } from "../lib/chandas.js";
 import { pada, samhita } from "../lib/patha.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const bin = join(root, "bin/ss.js");
+const bin = join(root, "bin/ssc.js");
 const ss = (args, options = {}) => spawnSync(process.execPath, [bin, ...args], { encoding: "utf8", ...options });
 const node = (file) => spawnSync(process.execPath, ["--no-warnings", file], { encoding: "utf8" });
 const example = (name) => join(root, "examples", name + ".ss");
@@ -37,6 +37,12 @@ const EXPECTED = {
   samadhi: "चित्तवृत्तिनिरोधः\n",
   mandala: "शून्यता: мандала завершена и стёрта — программа проверена, но не исполнена.\n",
 };
+
+test("команда зовётся ssc и om, а не ss: имя ss в Linux занято", () => {
+  const { bin: names } = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
+  assert.deepEqual(Object.keys(names).sort(), ["om", "sanscript", "ssc"]);
+  for (const file of Object.values(names)) assert.equal(join(root, file), bin);
+});
 
 // примеры для браузера: в Node не исполняются, проверяется только перевод
 const BROWSER = ["urdhva-padmasana"];
